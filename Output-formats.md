@@ -2,11 +2,16 @@ After instantiating and running the model on some sequences, the standard output
 
 ```python
 from anarcii import Anarcii
+
 model = Anarcii(seq_type="antibody")
+
 seqs = ["DVVMTQTPLSLPVSLGDQASISCRSSQSLVHSNGNTYLNWYLQKAGQSPKLLIYKVSNRFSGVPDRFSGSGSGTDFTLKISRVEAEDLGIYFCSQTTHVPPTFGGGTKLEIKR",
         "LPGARCAYDMTQTPASVEVAVGGTVTIKCQASQSISTYLSWYQQKPGQRPKLLIYRASTLASGVSSRFKGSGSGTEFTLTISGVECADAATYYCQQGWSSSNVENVFGGGTEVVVKG"]
+
 results = model.number(seqs)
 ```
+
+<br>
 
 ## Python objects
 
