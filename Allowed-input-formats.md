@@ -1,6 +1,3 @@
-ANARCII can be used within Python, but also from the command line
-
-
 # Python lists
 
 If running in Python then the model can process either a list of sequences, or else a list of tuples of the format (name, SEQUENCE). The output will be the same, except when passed a list without names the model will name every sequence as seq0, seq1 etc.
