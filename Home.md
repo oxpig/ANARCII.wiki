@@ -27,6 +27,7 @@ Using device CUDA with 12 CPUs
 {'chain_type': 'K', 'score': 30.665, 'query_start': 0, 'query_end': 111, 'error': None, 'scheme': 'imgt', 'query_name': 'seq0'}
 ```
 
+<br>
 
 ## Under the hood
 The suite contains 5 models: 
