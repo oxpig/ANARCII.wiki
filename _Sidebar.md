@@ -6,7 +6,10 @@
 * [Fasta files](https://github.com/ALGW71/ANARCII-DEV/wiki/Allowed-input-formats#fasta-files)
 * [More than 100K](https://github.com/ALGW71/ANARCII-DEV/wiki/Allowed-input-formats#more-than-100k-sequences)
 * [PDB/mmCIF](https://github.com/ALGW71/ANARCII-DEV/wiki/Allowed-input-formats#pdbmmcif-files)
+
 ### [Outputs](https://github.com/ALGW71/ANARCII-DEV/wiki/Output-formats)   
+* [Python objects](https://github.com/ALGW71/ANARCII-DEV/wiki/Output-formats#python-objects) 
+* [Files](https://github.com/ALGW71/ANARCII-DEV/wiki/Output-formats#files)
 ### [Using the CLI](https://github.com/ALGW71/ANARCII-DEV/wiki/Command-Line-Usage)   
 ### [Conditioning guide](https://github.com/ALGW71/ANARCII-DEV/wiki/Conditioning-guide)   
 ### [FAQs](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs)  
