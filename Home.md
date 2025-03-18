@@ -6,7 +6,7 @@ The ANARCII package is a suite of transformer language models that take antigen 
 ```python
 from anarcii import Anarcii
 
-model = Anarcii(seq_type="antibody", mode="accuracy")
+model = Anarcii(seq_type="antibody")
 
 seqs = ["DVVMTQTPLSLPVSLGDQASISCRSSQSLVHSNGNTYLNWYLQKAGQSPKLLIYKVSNRFSGVPDRFSGSGSGTDFTLKISRVEAEDLGIYFCSQTTHVPPTFGGGTKLEIKR",
         "LPGARCAYDMTQTPASVEVAVGGTVTIKCQASQSISTYLSWYQQKPGQRPKLLIYRASTLASGVSSRFKGSGSGTEFTLTISGVECADAATYYCQQGWSSSNVENVFGGGTEVVVKG"]
