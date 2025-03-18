@@ -14,25 +14,33 @@ seqs = ["DVVMTQTPLSLPVSLGDQASISCRSSQSLVHSNGNTYLNWYLQKAGQSPKLLIYKVSNRFSGVPDRFSGSG
 results = model.number(seqs)
 ```
 
-The results object looks like:
-```shell
+The results object is a list equal to the number of sequences. Each element is a tuple, the first element being the numbering.
+```python
+results[0][0]
+```
 
-[([((1, ' '), 'D'),
-   ((2, ' '), 'V'),
-   ((3, ' '), 'V'),
-   ...
-   ((128, ' '), '-')],
+```shell
+[((1, ' '), 'D'),
+ ((2, ' '), 'V'),
+ ((3, ' '), 'V'),
+ ((4, ' '), 'M'),
+ ((5, ' '), 'T'),
+ ...
+```
+
+The second element is a dictionary of the meta data.
+```python
+results[0][1]
+```
+```console
   {'chain_type': 'K',
    'score': 30.665,
    'query_start': 0,
    'query_end': 111,
    'error': None,
    'scheme': 'imgt',
-   'query_name': 'seq0'}),
-...]
+   'query_name': 'seq0'}
 ```
-This is a list equal to sequence length. Each list element is a tuple with a list for sequence numbering, and a dictionary of other info.
-
 
 <br>
 
