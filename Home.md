@@ -2,6 +2,7 @@ The ANARCII package is a suite of transformer language models that take antigen 
 
 
 # Under the hood
+The suite contains 5 models: antibody-accuracy, antibody-speed, tcr-accuracy, tcr-speed, shark/VNAR.
 
 
 # Differences between models
