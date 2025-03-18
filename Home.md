@@ -1,4 +1,4 @@
-### Welcome to the ANARCII-DEV wiki!
+### ANARCII user guide.
 
 Please find a series of examples on how to use the ANARCII model suite to number your antigen receptor sequences.
 
