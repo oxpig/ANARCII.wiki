@@ -1,5 +1,6 @@
 The ANARCII package is a suite of transformer language models that take antigen receptor sequences such as antibodies or TCRs and predict the IMGT (or alternate scheme) numbering through auto-regressive inference.
 
+<br>
 
 ## Quick start
 ```python
@@ -18,6 +19,7 @@ print(results[0][0])
 print(results[0][1])
 ```
 
+<br>
 
 ```shell
 Using device CUDA with 12 CPUs
