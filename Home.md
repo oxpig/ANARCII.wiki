@@ -2,7 +2,7 @@ The ANARCII package is a suite of transformer language models that take antigen 
 
 
 ## Quick start
-Select the type of sequence (antibody, tcr, shark or unknown) and instantiate the model. Run on your list of sequences.
+Select the type of sequence (antibody, tcr, shark or unknown) and instantiate the model. Call the number method on a list of sequences, path to a fasta or PDB file.
 ```python
 from anarcii import Anarcii
 
