@@ -1,10 +1,5 @@
-# Use the API
+# Use the Python API
 
 
 
 # Command line interface
-
-
-
-# Perform conditioning
-* Outputs to conform to specific numbering patterns or conventions.
