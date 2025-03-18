@@ -2,7 +2,7 @@ The ANARCII package is a suite of transformer language models that take antigen 
 
 
 
-# Under the hood
+## Under the hood
 The suite contains 5 models: 
 * _Antibody-accuracy_ - predicts chain H, K or L and numbering, speed = ~29,000 sequences per minute on an A100.
 * _Antibody-speed_ - predicts chain H, K or L and numbering, speed = ~47,000 sequences per minute on an A100.
