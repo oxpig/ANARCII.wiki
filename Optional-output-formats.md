@@ -1,13 +1,19 @@
 # Python objects
-## Lists
-## Dictionary
-## Legacy format
+
+### Lists
+
+### Dictionary
+
+### Legacy format
 
 
 # Files
-## Text
-## JSON
-## CSV
+
+### Text
+
+### JSON
+
+### CSV
 
 
 # Issues with output files in unknown mode
