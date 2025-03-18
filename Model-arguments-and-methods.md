@@ -65,6 +65,9 @@ results = model.number(seqs)
 
 # Number() arguments
 
+```python
+results = model.number(seqs)
+```
 
 
 
