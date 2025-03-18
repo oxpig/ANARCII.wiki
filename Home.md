@@ -1,7 +1,20 @@
 The ANARCII package is a suite of transformer language models that take antigen receptor sequences such as antibodies or TCRs and predict the IMGT (or alternate scheme) numbering through auto-regressive inference.
 
+<br>
 
+## Quick start
+```python
+from anarcii import Anarcii
 
+model = Anarcii(seq_type="antibody", mode="accuracy")
+
+seqs = ["DVVMTQTPLSLPVSLGDQASISCRSSQSLVHSNGNTYLNWYLQKAGQSPKLLIYKVSNRFSGVPDRFSGSGSGTDFTLKISRVEAEDLGIYFCSQTTHVPPTFGGGTKLEIKR",
+        "LPGARCAYDMTQTPASVEVAVGGTVTIKCQASQSISTYLSWYQQKPGQRPKLLIYRASTLASGVSSRFKGSGSGTEFTLTISGVECADAATYYCQQGWSSSNVENVFGGGTEVVVKG"]
+
+results = model.number(seqs)
+```
+
+<br>
 
 ## Under the hood
 The suite contains 5 models: 
@@ -13,6 +26,8 @@ The suite contains 5 models:
 
 * _Shark/VNAR_ (accuracy model only) - antibody accuracy model fine tuned on a small dataset of shark VNAR sequences from PLAbDab-Nano (https://opig.stats.ox.ac.uk/webapps/plabdab-nano/) which were numbered using antibody accuracy model with conditioning to correct outputs to conform fully to IMGT definitions.
 
+
+<br>
 
 
 ## Differences between models
