@@ -1,9 +1,10 @@
-### Number sequences in Python.
+### Use the API
 
 
 
-### Number sequences from the command line.
+### Command line interface
 
 
 
-### Condition outputs to conform to specific numbering patterns or conventions.
+### Perform conditioning
+* Outputs to conform to specific numbering patterns or conventions.
