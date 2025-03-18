@@ -1,9 +1,9 @@
-### Speed versus accuracy mode
+# Speed versus accuracy mode
 
-### Recommended batch sizes
+# Recommended batch sizes
 
-### Understanding sequence scores
+# Understanding sequence scores
 
-### Processing large files
+# Processing large files
 
-### Unknown mode
+# Unknown mode
