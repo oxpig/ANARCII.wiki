@@ -1,18 +1,20 @@
- - [Home](https://github.com/ALGW71/ANARCII-DEV/wiki/Home)   
+[Home](https://github.com/ALGW71/ANARCII-DEV/wiki/Home)   
 
- - [Installation](https://github.com/ALGW71/ANARCII-DEV/wiki/Installation)   
 
- - [Model arguments](https://github.com/ALGW71/ANARCII-DEV/wiki/Model-arguments-and-methods)   
+[Installation](https://github.com/ALGW71/ANARCII-DEV/wiki/Installation)   
 
- - [Allowed Inputs](https://github.com/ALGW71/ANARCII-DEV/wiki/Allowed-input-formats)   
 
- - [Outputs](https://github.com/ALGW71/ANARCII-DEV/wiki/Output-formats)   
+[Model arguments](https://github.com/ALGW71/ANARCII-DEV/wiki/Model-arguments-and-methods)   
 
- - [Using the CLI](https://github.com/ALGW71/ANARCII-DEV/wiki/Command-Line-Usage)   
+[Allowed Inputs](https://github.com/ALGW71/ANARCII-DEV/wiki/Allowed-input-formats)   
 
- - [Conditioning guide](https://github.com/ALGW71/ANARCII-DEV/wiki/Conditioning-guide)   
+[Outputs](https://github.com/ALGW71/ANARCII-DEV/wiki/Output-formats)   
 
- - [FAQs](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs)  
+[Using the CLI](https://github.com/ALGW71/ANARCII-DEV/wiki/Command-Line-Usage)   
+
+[Conditioning guide](https://github.com/ALGW71/ANARCII-DEV/wiki/Conditioning-guide)   
+
+[FAQs](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs)  
 
 
 
