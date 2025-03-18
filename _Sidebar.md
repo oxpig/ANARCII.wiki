@@ -1,10 +1,10 @@
-  * [Home](https://github.com/ALGW71/ANARCII-DEV/wiki/Home)
-  * [Installation](https://github.com/ALGW71/ANARCII-DEV/wiki/Installation)
-  * [How to...](https://github.com/ALGW71/ANARCII-DEV/wiki/How-to...)
-  * [Model arguments](https://github.com/ALGW71/ANARCII-DEV/wiki/Model-arguments-and-methods)
-  * [Allowed Inputs](https://github.com/ALGW71/ANARCII-DEV/wiki/Allowed-input-formats)
-  * [Outputs](https://github.com/ALGW71/ANARCII-DEV/wiki/Output-formats)
-  * [FAQs](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs)
+[Home](https://github.com/ALGW71/ANARCII-DEV/wiki/Home)
+[Installation](https://github.com/ALGW71/ANARCII-DEV/wiki/Installation)
+[How to...](https://github.com/ALGW71/ANARCII-DEV/wiki/How-to...)
+[Model arguments](https://github.com/ALGW71/ANARCII-DEV/wiki/Model-arguments-and-methods)
+[Allowed Inputs](https://github.com/ALGW71/ANARCII-DEV/wiki/Allowed-input-formats)
+[Outputs](https://github.com/ALGW71/ANARCII-DEV/wiki/Output-formats)
+[FAQs](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs)
 
 
 
