@@ -10,6 +10,7 @@
 ### [Outputs](https://github.com/ALGW71/ANARCII-DEV/wiki/Output-formats)   
 * [Python objects](https://github.com/ALGW71/ANARCII-DEV/wiki/Output-formats#python-objects) 
 * [Files](https://github.com/ALGW71/ANARCII-DEV/wiki/Output-formats#files)
+* [Alternate number schemes](https://github.com/ALGW71/ANARCII-DEV/wiki/Output-formats#alternate-number-schemes)
 ### [Using the CLI](https://github.com/ALGW71/ANARCII-DEV/wiki/Command-Line-Usage)   
 ### [Conditioning guide](https://github.com/ALGW71/ANARCII-DEV/wiki/Conditioning-guide)   
 ### [FAQs](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs)  
