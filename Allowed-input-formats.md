@@ -1,6 +1,6 @@
-**Please note:**  If you pass the model a list of sequences, or fasta file which contains **more than 102,400 sequences** - then the outputs will be written to a temp file from which you can obtain a csv/json/text output. 
+**Please note:**  If you pass the model a list of sequences, or fasta file which contains **more than 102,400 sequences** - then the outputs will be written to a temp file from which you can obtain a [csv/json/text output](https://github.com/ALGW71/ANARCII-DEV/wiki/Allowed-input-formats#to-csvjsontext). 
 
-**The model will not return an object in python.** This is to prevent excessive usage of RAM. If you have a lot of RAM, then the **max_seqs_len** variable can be modified to ensure the model holds the numbered sequences in memory and these are held in the results variable.
+**The model will not return an object in python.** This is to prevent excessive usage of RAM. If you have a lot of RAM, then the [**max_seqs_len** variable can be modified](https://github.com/ALGW71/ANARCII-DEV/wiki/Allowed-input-formats#increasing-max_seqs_len) to ensure the model holds the numbered sequences in memory and these are held in the results variable.
 
 <br>
 
