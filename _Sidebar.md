@@ -4,7 +4,7 @@
  - [Model arguments](https://github.com/ALGW71/ANARCII-DEV/wiki/Model-arguments-and-methods)   
  - [Allowed Inputs](https://github.com/ALGW71/ANARCII-DEV/wiki/Allowed-input-formats)   
  - [Outputs](https://github.com/ALGW71/ANARCII-DEV/wiki/Output-formats)   
- - [Conditioning guide] (https://github.com/ALGW71/ANARCII-DEV/wiki/Conditioning-guide)
+ - [Conditioning guide] https://github.com/ALGW71/ANARCII-DEV/wiki/Conditioning-guide)   
  - [FAQs](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs)  
 
 
