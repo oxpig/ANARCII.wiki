@@ -1,4 +1,4 @@
-Folk don't like reading these days. For those of you what prefer reels and stories find the following links to a quick videos for installing and using ANARCII.
+Folk don't like reading these days. For those of you what prefer reels and stories find the following links to some short videos for installing and using ANARCII.
 
 ### Installing on windows.
 
