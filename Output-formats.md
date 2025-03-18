@@ -82,6 +82,18 @@ None
 
 
 ## Alternate number schemes
+Available schemes are kabat, martin, chothia and Aho.
+
+```python
+from anarcii import Anarcii
+
+model = Anarcii(seq_type="antibody")
+
+seq = ["QVQLVQSGAEVKKPGSSVKVSCTSSEVTFSSFAISWVRQAPGQGLEWLGGISPMFGTPNYAQKFQGRVTITADQSTRTAYMDLRSLRSEDTAVYYCARSPSYICSGGTCVFDHWGQGTLVTVSSGGGGSG"]
+results = model.number(seq)
+
+model.to_scheme("martin")
+```
 
 <br>
 
