@@ -1,9 +1,9 @@
-### Speed versus accuracy mode: what mode should I use?
+### Speed versus accuracy mode
 
-### What batch size for my architecture?
+### Recommended batch sizes
 
-### Why do I see differences in the score depending on the non-antibody sequence content?
+### Understanding sequence scores
 
-### Can I number millions of sequences - what are the output file formats?
+### Processing large files
 
-### How does the model "unknown" mode work?
+### Unknown mode
