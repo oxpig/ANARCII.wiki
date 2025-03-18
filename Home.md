@@ -31,7 +31,7 @@ The results object looks like:
    'query_name': 'seq0'}),
 ...]
 ```
-
+This is a list equal to sequence length. Each list element is a tuple with a list for sequence numbering, and a dictionary of other info.
 
 
 <br>
