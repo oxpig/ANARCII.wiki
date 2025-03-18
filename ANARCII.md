@@ -4,6 +4,6 @@ The ANARCII package is a suite of transformer language models that take antigen 
 # Under the hood
 
 
-### Difficulties with language models
+# Differences between models
 
 
