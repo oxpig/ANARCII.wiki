@@ -1,4 +1,4 @@
-### FAQs:
+### FAQs
 
 * [Speed versus accuracy mode: what mode should I use?](https://github.com/ALGW71/ANARCII-DEV/wiki/Speed-versus-accuracy-mode:-what-mode-should-I-use%3F)
 
@@ -11,7 +11,7 @@
 * How does the model "unknown" mode work?
 
 
-### How to use ANARCII:
+### How to use ANARCII
 1. Number sequences in Python.
 2. Number sequences from the command line.
 3. Condition outputs to conform to specific numbering patterns or conventions.
