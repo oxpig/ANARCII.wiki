@@ -14,4 +14,5 @@ The suite contains 5 models:
 
 ## Differences between models
 
+The accuracy models show slightly improved agreement with the original ANARCI numbering predictions on held out test sets. They also are more consistently able to identify conserved residues in rare sequence types not seen in training. For this reason we recommend using the accuracy models when compute/time is not limited or else when working with rare or novel sequence types and formats not well represented in antibody databases such as OAS  which formed the training data for these models (https://opig.stats.ox.ac.uk/webapps/oas).
 
