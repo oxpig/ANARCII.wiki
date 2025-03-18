@@ -1,4 +1,4 @@
-# How conditioning works.
+### How conditioning works.
 * The process of auto regressive inference allows us to directly modify outputs of a model before they are passed to the decoder for the prediction of the next token. 
 * We can take advantage this by identifying the sequence patterns in numbering that precede where the model makes a "mistake" or simply deviates from a specific numbering pattern (for example defined by the IMGT germlines).
 * Through identifying regex matches that indicate the beginning of the antibody sequences, the CDR2 gap or the start and end of the CDR3 we can modify the next token and pass the corrected sequence to the decoder at the time of the incorrect prediction.
