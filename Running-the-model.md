@@ -4,8 +4,6 @@
 
 #### mode
 
-#### scfv_or_concatenated_chains
-
 #### batch_size
 
 #### cpu
