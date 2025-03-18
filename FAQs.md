@@ -1,4 +1,4 @@
-# Recommended batch sizes
+## Recommended batch sizes
 Increasing batch size does not increase inference speed. This only works if all sequences are of a similar length.
 #### When working with large numbers of sequences (10,000+):
 * If most sequences are of a similar length, increase batch size.
@@ -10,7 +10,7 @@ Increasing batch size does not increase inference speed. This only works if all 
 
 <br>
 
-# Understanding sequence scores
+## Understanding sequence scores
 
 Sequence scores are calculated by summing the logits of the integer tokens in a numbered sequence (not the logit values of the residues predicted to be insertions). These scores were demonstrated to differentiate between antibody sequences, TCRs and non-antibody sequences in our tests (see paper Figure 4B). However, we have observed that they show minor variation on different architectures and versions of python/torch in a small number of sequences. These differences are minimal.
 
@@ -18,6 +18,6 @@ Another factor that may result in slight differences to sequence scores are the 
 
 <br>
 
-# Unknown mode
+## Unknown mode
 
 Unknown mode first passes all sequences to a classifier model that has been trained on the ANARCII training data to rapidly classify whether a sequence is an antibody or a TCR. All sequences pass through this model and are dropped into separate buckets. Each bucket is then passed as normal to the relevant antibody/TCR model and returned to the user.
