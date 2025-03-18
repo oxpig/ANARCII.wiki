@@ -2,7 +2,7 @@ Folk don't like reading these days. For those of you what prefer reels and stori
 
 ### Installing on windows.
 
-### Install on WSL.
+### Installing on WSL.
 
 ### Using the notebooks.
 
