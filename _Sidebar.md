@@ -1,8 +1,6 @@
-[Home](https://github.com/ALGW71/ANARCII-DEV/wiki/Home)   
-
+###[Home](https://github.com/ALGW71/ANARCII-DEV/wiki/Home)   
 
 [Installation](https://github.com/ALGW71/ANARCII-DEV/wiki/Installation)   
-
 
 [Model arguments](https://github.com/ALGW71/ANARCII-DEV/wiki/Model-arguments-and-methods)   
 
