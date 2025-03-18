@@ -4,8 +4,7 @@ Please find a series of examples on how to use the ANARCII model suite to number
 
 Some questions you may have:
 
-* Speed versus accuracy mode: what mode should I use?
-
+* [Speed versus accuracy mode: what mode should I use?](https://github.com/ALGW71/ANARCII-DEV/wiki/Speed-versus-accuracy-mode:-what-mode-should-I-use%3F)
 * What batch size for my architecture?
 
 * Why do I see differences in the score depending on the non-antibody sequence content?
