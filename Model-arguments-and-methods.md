@@ -44,7 +44,7 @@ results = model.number(seqs)
   In combination with **`seq_type`* this determines the model. One of `"accuracy"` or `"speed"`.
 
 - **`batch_size`** *(int, default=8)*:  
-  Number of sequences processed at a time. See section [recommended batch sizes](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQ-page#recommended-batch-sizes).
+  Number of sequences processed at a time. See section [recommended batch sizes](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs#recommended-batch-sizes).
 
 - **`cpu`** *(bool, default=False)*:  
   If set to `True`, explicitly forces the use of CPU computation instead of GPU, regardless of availability.
