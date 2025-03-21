@@ -10,7 +10,7 @@ However all flags can be accessed.
 anarcii --seq_type antibody --ncpu 4 --mode speed --output myseq.txt DVVMTQTPLSLPVSLGDQASISCRSSQSLVHSNGNTYLNWYLQKAGQSPKLLIYKVSNRFSGVPDRFSGSGSGTDFTLKISRVEAEDLGIYFCSQTTHVPPTFGGGTKLEIKR
 ```
 
-The path to a fasta file can be provided as well as **`max_seqs_len`** argument.
+The path to a fasta file can be provided as well as **`max_seqs_len`** argument to expand.
 
 ```shell
 anarcii --seq_type antibody --ncpu 4 --mode speed --output myseq.txt --max_seqs_len 2000000 seqs.fasta
