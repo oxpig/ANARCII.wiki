@@ -20,16 +20,16 @@ anarcii --seq_type antibody --ncpu 4 --mode speed --output myseq.txt --max_seqs_
 
 ### All CLI flags
 
-**`--seq_type`**, **`-t`**
+**`--seq_type`**, **`-t`** - Sequence type (default: antibody). One of antibody, tcr, shark or unknown.
 
-**`--batch_size`**, **`-b`**
+**`--batch_size`**, **`-b`** - Batch size for processing (default: 32).
 
-**`--cpu`**, **`-c`**
+**`--cpu`**, **`-c`** - Run on CPU (default: False, if available runs on a GPU).
 
-**`--ncpu`**, **`-n`**
+**`--ncpu`**, **`-n`** - Number of CPU threads to use (default: -1, all available).
 
-**`--mode`**, **`-m`**
+**`--mode`**, **`-m`** - Mode for running the model (default: accuracy).
 
-**`--output`**, **`-o`**
+**`--output`**, **`-o`** - Specify the output file (must end in .txt, .csv or .json).
 
-**`--verbose`**, **`-v`**
+**`--verbose`**, **`-v`** - Run on CPU (default: False).
