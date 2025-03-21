@@ -111,4 +111,4 @@ model.to_text(filename + ".txt")
 <br>
 
 # Issue with large output files in unknown mode
-When working with more than 100K sequences in unknown mode, if either the number of TCRs or antibodies exceeds 100K (**`max_seqs_len`**) then outputs can only be retrieved by to_...(file_path). At present the input order is not preserved. We are working on this fix.
+When working with more than 100K sequences in unknown mode, if either the number of TCRs or antibodies exceeds 100K (**`max_seqs_len`**) then outputs can only be retrieved by **`to_...(file_path)`**. At present the input order is not preserved. We are working on this fix.
