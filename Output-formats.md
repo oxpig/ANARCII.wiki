@@ -98,13 +98,17 @@ model.to_scheme("martin")
 <br>
 
 ## Files
+After running the model outputs can be written to the file type of choice using the **`model.to_...(file_path)`** methods
+```python
+# Save the last seqs to a csv, text or json file
+filename = "./example_outputs/tmp"
 
-### Text
+model.to_csv(filename + ".csv")
+model.to_json(filename + ".json")
+model.to_text(filename + ".txt")
+```
 
-### JSON
+<br>
 
-### CSV
-
-
-# Issues with output files in unknown mode
-
+# Issue with large output files in unknown mode
+When working with more than 100K sequences in unknown mode, if either the number of TCRs or antibodies exceeds 100K (**`max_seqs_len`**) then outputs can only be retrieved by to_...(file_path). At present the input order is not preserved. We are working on this fix.
