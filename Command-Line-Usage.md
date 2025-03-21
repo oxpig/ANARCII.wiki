@@ -19,3 +19,17 @@ anarcii --seq_type antibody --ncpu 4 --mode speed --output myseq.txt --max_seqs_
 <br>
 
 ### All CLI flags
+
+**`--seq_type`**, **`-t`**
+
+**`--batch_size`**, **`-b`**
+
+**`--cpu`**, **`-c`**
+
+**`--ncpu`**, **`-n`**
+
+**`--mode`**, **`-m`**
+
+**`--output`**, **`-o`**
+
+**`--verbose`**, **`-v`**
