@@ -16,7 +16,7 @@ anarcii --seq_type antibody --ncpu 4 --mode speed --output myseq.txt --max_seqs_
 
 <br>
 
-### CLI flags
+All available flags are listed below:
 
 **`--seq_type`**, **`-t`** - Sequence type (default: antibody). One of antibody, tcr, shark or unknown.
 
