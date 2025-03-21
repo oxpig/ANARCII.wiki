@@ -1,5 +1,3 @@
-### Using the command line interface
-
 Basic command line usage involves passing a single sequence.
 ```shell
 anarcii DVVMTQTPLSLPVSLGDQASISCRSSQSLVHSNGNTYLNWYLQKAGQSPKLLIYKVSNRFSGVPDRFSGSGSGTDFTLKISRVEAEDLGIYFCSQTTHVPPTFGGGTKLEIKR
@@ -18,7 +16,7 @@ anarcii --seq_type antibody --ncpu 4 --mode speed --output myseq.txt --max_seqs_
 
 <br>
 
-### All CLI flags
+### CLI flags
 
 **`--seq_type`**, **`-t`** - Sequence type (default: antibody). One of antibody, tcr, shark or unknown.
 
@@ -29,6 +27,8 @@ anarcii --seq_type antibody --ncpu 4 --mode speed --output myseq.txt --max_seqs_
 **`--ncpu`**, **`-n`** - Number of CPU threads to use (default: -1, all available).
 
 **`--mode`**, **`-m`** - Mode for running the model (default: accuracy).
+
+**`--max_seqs_len`**, **`-l`** - Threshold for batch processing (default: 102,400, processing sequences over this number will run in batch mode).
 
 **`--output`**, **`-o`** - Specify the output file (must end in .txt, .csv or .json).
 
