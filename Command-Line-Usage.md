@@ -30,6 +30,6 @@ All available flags are listed below:
 
 **`--max_seqs_len`**, **`-l`** - Threshold for batch processing (default: 102,400, processing sequences over this number will run in batch mode).
 
-**`--output`**, **`-o`** - Specify the output file (must end in .txt, .csv or .json).
+**`--output`**, **`-o`** - Specify the output file (must end in .csv or .msgpack).
 
 **`--verbose`**, **`-v`** - Run on CPU (default: False).
