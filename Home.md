@@ -25,7 +25,9 @@ for key, value in results.items():
 ```
 
 <br>
+
 Results look like:
+
 ```shell
 Using device CUDA with 12 CPUs
 Sequence 1
