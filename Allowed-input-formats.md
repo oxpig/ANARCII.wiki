@@ -49,7 +49,7 @@ results = model.number(seqs)
 
 In default mode, ANARCII will process more than 102,400 sequences in batches of 102,400 and write each chunk to a temporary file. This file can then be converted to a csv/json/text file by calling the to_..() methods from the model.
 
-### To csv/json/text
+### To csv or msgpack
 
 ```python
 from anarcii import Anarcii
