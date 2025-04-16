@@ -66,14 +66,6 @@ model.to_csv("my_seqs.csv")
 model.to_msgpack("my_seqs.msgpack")
 ```
 
-```console
-Length of output list: 0
-
-Last output saved to ./example_outputs/tmp.csv
-Last output saved to ./example_outputs/tmp.json
-Last output saved to ./example_outputs/tmp.txt
-```
-
 <br>
 
 
