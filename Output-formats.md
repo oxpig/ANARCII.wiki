@@ -1,4 +1,4 @@
-After instantiating and running the model on some sequences, the standard output is a list of tuples.
+After instantiating and running the model on some sequences, the output is a dictionary of dictionaries of the format {query_name:meta_dict}.
 
 ```python
 from anarcii import Anarcii
@@ -8,7 +8,7 @@ model = Anarcii(seq_type="antibody")
 seqs = ["DVVMTQTPLSLPVSLGDQASISCRSSQSLVHSNGNTYLNWYLQKAGQSPKLLIYKVSNRFSGVPDRFSGSGSGTDFTLKISRVEAEDLGIYFCSQTTHVPPTFGGGTKLEIKR",
         "LPGARCAYDMTQTPASVEVAVGGTVTIKCQASQSISTYLSWYQQKPGQRPKLLIYRASTLASGVSSRFKGSGSGTEFTLTISGVECADAATYYCQQGWSSSNVENVFGGGTEVVVKG"]
 
-# A list of tuples
+# A dict of dicts
 results = model.number(seqs)
 ```
 
