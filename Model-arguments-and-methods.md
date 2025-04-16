@@ -23,9 +23,7 @@ model = Anarcii(seq_type="tcr",
                 batch_size=128, 
                 cpu=True, 
                 ncpu=32, 
-                output_format="legacy", 
                 verbose=True, 
-                debug_input=True,
                 max_seqs_len=10_000_000)
 
 seqs = "lots_of_seqs.fasta"
@@ -51,9 +49,6 @@ results = model.number(seqs)
 
 - **`ncpu`** *(int, default=-1)*:  
   Number of CPU cores to use. This does impact speed when running on a GPU (queuing of the dataloader), therefore it is recommended to increase this as much as possible to maximise speed when running on large numbers of sequences.
-
-- **`legacy_format`** *(bool, default=False)*:  
-  If `True`, outputs data in the ANARCI format for compatibility with legacy pipelines.
 
 - **`verbose`** *(bool, default=False)*:  
   Provides more info on the progress during model processing. Useful for monitoring, especially when running on many sequences.
