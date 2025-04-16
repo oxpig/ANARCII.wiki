@@ -61,10 +61,9 @@ seqs = "example_data/one_million_seqs.fasta"
 results = model.number(seqs)
 print("Length of output list:", len(results), "\n")
 
-# sequences can be written to a csv/json/text file
+# sequences can be written to a csv file or a highly efficient MessagePack (.msgpack) file format (https://msgpack.org/index.html).
 model.to_csv("my_seqs.csv")
-model.to_json("my_seqs.json")
-model.to_text("my_seqs.txt")
+model.to_msgpack("my_seqs.msgpack")
 ```
 
 ```console
