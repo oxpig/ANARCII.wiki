@@ -11,7 +11,7 @@ anarcii --seq_type antibody --ncpu 4 --mode speed --output myseq.txt DVVMTQTPLSL
 The path to a fasta file can be provided as well as **`max_seqs_len`** argument to expand.
 
 ```shell
-anarcii --seq_type antibody --ncpu 4 --mode speed --output myseq.txt --max_seqs_len 2000000 seqs.fasta
+anarcii --seq_type antibody --ncpu 4 --mode speed --output myseq.csv --max_seqs_len 2000000 seqs.fasta
 ```
 
 <br>
