@@ -14,6 +14,9 @@
 
 ### [Using the CLI](https://github.com/ALGW71/ANARCII-DEV/wiki/Command-Line-Usage)   
 ### [Conditioning guide](https://github.com/ALGW71/ANARCII-DEV/wiki/Conditioning-guide)   
+
+### [MessagePack](https://github.com/oxpig/ANARCII/wiki/Working-with-MessagePack)
+
 ### [FAQs](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs)
 * [Batch sizes](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs#recommended-batch-sizes)
 * [Sequence scores](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs#understanding-sequence-scores)
