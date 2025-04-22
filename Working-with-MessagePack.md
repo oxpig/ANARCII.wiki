@@ -15,4 +15,4 @@ model = Anarcii(
 ```
 
 
-You can reduce **`max_seqs_len`** to ensure that the model does not run out of RAM when processing and just write to a **`.msgpack`** file, or else increase **`max_seqs_len`** when working with lots of RAM (1M sequences will use ~100G of RAM) so that outputs are returned as a Python dictionary object held in memory which can be processed downstream.
+You can reduce **`max_seqs_len`** to ensure the model does not run out of RAM when processing and just write to a **`.msgpack`** file, or else increase **`max_seqs_len`** when working with lots of RAM (1M sequences will use ~100G of RAM) so that outputs are returned as a Python dictionary object held in memory which can be processed downstream.
