@@ -69,8 +69,9 @@ from anarcii.utils import from_msgpack_map
 gen_object = from_msgpack_map(results, chunk_size=102400)
 
 # This can be iterated over in default chunk size of 102,400. 
-# To access more or less of the msgpack contents per iteration (by calling next() or the number of loop iterations), 
+# To access more or less of the msgpack contents per iteration (by calling next() or in loop iterations), 
 # simply modify the chunk_size parameter in the from_msgpack_map() function.
+
 dt = next(gen_object)
 print(dt)
 ```
