@@ -54,7 +54,7 @@ results = model.number(seqs)
   Provides more info on the progress during model processing. Useful for monitoring, especially when running on many sequences.
 
 - **`max_seqs_len`** *(int, default=102400)*:  
-  Defined the threshold for entering batch mode. If the input fasta file or list of sequences is greater than 102,400 then the model will enter batch mode to save RAM and outputs must be accessed by running **`model.to_csv("myseqs.csv")`** etc. This can be increased if you are not limited by RAM and want the model to return an object in python. See [more than 100K sequences](**`).
+  Defined the threshold for entering batch mode. If the input fasta file or list of sequences is greater than 102,400 then the model will enter batch mode (writing outputs to a .mspack file which can be accessed in a memory efficient way) to save RAM and outputs must be accessed by running **`model.to_csv("myseqs.csv")`** etc or interacting with the .msgpack file. This can be increased if you are not limited by RAM and want the model to return an object in python. See [more than 100K sequences](**`).
 
 
 
