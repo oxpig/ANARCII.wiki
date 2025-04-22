@@ -1,5 +1,7 @@
 MessagePack is an excellent way of working with big data (see https://msgpack.org/). It allows for memory efficient serialisation of large files, this means you can read and write without blowing up RAM usage.
 
+In our tests, we find that the model uses ~7-10 GB of RAM (peak usage during inference) for every 100,000 sequences being processed.
+
 ANARCII decides to write to a msgpack output based on the number of sequences being processed, and whether that number exceeds the **`max_seqs_len`** *(int, default=102400)* value. **`max_seqs_len`** is set on model instantiation.
 
 ```python
