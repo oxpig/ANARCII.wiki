@@ -87,6 +87,9 @@ The contents of dt will not exceed 102,400 (chunk_size) sequences.
 ```
 
 #### Example with a chunk size of 1. 
+
+In from_msgpack_map() set **`chunk_size = 1`**.
+
 To access the each chunk, simply iterate over the generator again.
 
 ```python
