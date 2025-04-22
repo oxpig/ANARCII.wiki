@@ -16,6 +16,9 @@
 ### [Conditioning guide](https://github.com/ALGW71/ANARCII-DEV/wiki/Conditioning-guide)   
 
 ### [MessagePack](https://github.com/oxpig/ANARCII/wiki/Working-with-MessagePack)
+* [Writing](https://github.com/oxpig/ANARCII/wiki/Working-with-MessagePack#writing-to-messagepack)
+* [Reading](https://github.com/oxpig/ANARCII/wiki/Working-with-MessagePack#reading-a-messagepack-file)
+* [Converting](https://github.com/oxpig/ANARCII/wiki/Working-with-MessagePack#converting-to-a-csv)
 
 ### [FAQs](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs)
 * [Batch sizes](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs#recommended-batch-sizes)
