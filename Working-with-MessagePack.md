@@ -62,7 +62,7 @@ Last output saved to my_file_path.msgpack in scheme: None.
 So you have written your ANARCII numbered sequences to a **`.msgpack`** file. How do you explore the contents?
 
 ```python
-# import the from_msgpack function.
+# import from_msgpack_map() from utils.
 from anarcii.utils import from_msgpack_map
 
 # create a generator object
