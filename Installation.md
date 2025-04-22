@@ -26,7 +26,6 @@ Check version.
 ```shell
 anarcii --version
 ```
- <br>
 
 Or test numbering.
 ```shell
