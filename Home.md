@@ -43,8 +43,8 @@ dict_keys(['numbering', 'chain_type', 'score', 'query_start', 'query_end', 'erro
 
 ## Under the hood
 The suite contains 5 models: 
-* _Antibody-accuracy_ - predicts chain H, K or L and numbering, speed = ~29,000 sequences per minute on an A100.
-* _Antibody-speed_ - predicts chain H, K or L and numbering, speed = ~47,000 sequences per minute on an A100.
+* _Antibody-accuracy_ - predicts chain H, K or L and numbering, speed = ~50,000 sequences per minute on an A100.
+* _Antibody-speed_ - predicts chain H, K or L and numbering, speed = ~90,000 sequences per minute on an A100.
 
 * _TCR-accuracy_ - antibody accuracy model with expanded weights (vocabulary expansion) and fine tuned on TCR sequences to predict chain A, B, G or D and numbering (does not predict H, K or L).
 * _TCR-speed_ - antibody speed model with expanded weights (vocabulary expansion) and fine tuned on TCR sequences to predict chain A, B, G or D and numbering (does not predict H, K or L).
