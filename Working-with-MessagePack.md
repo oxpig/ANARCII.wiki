@@ -118,3 +118,9 @@ Length of contents:  1
 <br>
 
 ### Converting to a csv
+
+Finally, if ANARCII has output your large number of numbered sequences into a .msgpack file then you can simply convert this to a .csv file with a path of your choice.
+
+```python
+model.to_csv("my_csv.csv")
+```
