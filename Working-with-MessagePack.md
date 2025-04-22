@@ -16,3 +16,19 @@ model = Anarcii(
 
 
 You can reduce **`max_seqs_len`** to ensure the model does not run out of RAM when processing and just write to a **`.msgpack`** file, or else increase **`max_seqs_len`** when working with lots of RAM (1M sequences will use ~100G of RAM) so that outputs are returned as a Python dictionary object held in memory which can be processed downstream.
+
+```python
+seq = "./example_data/monoclonals_clean.fasta"
+
+# Results is the path to the msgpack file.
+results = model.number(seq)
+
+```
+
+In this mode the model will print the path to the serialised msgpack file.
+
+```console
+Using device CUDA with 1 CPUs
+
+ Serialising output to anarcii-7a357575-3f3b-45d7-82c9-abe13ceb4c98-imgt.msgpack as the number of sequences exceeds the serialisation limit of 2.
+```
