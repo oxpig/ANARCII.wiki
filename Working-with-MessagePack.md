@@ -61,7 +61,7 @@ Last output saved to my_file_path.msgpack in scheme: None.
 
 So you have written your ANARCII numbered sequences to a **`.msgpack`** file. How do you explore the contents?
 
-In the same way that you can control the batch size when writing sequences to a msgpack file, you can control the chunk size being read to avoid blowing up RAM usage.
+Analogous to controlling the batch size when writing sequences to a msgpack file, you can control the chunk size being read from a msgpack file back into Python to avoid blowing up RAM usage.
 
 #### Reading with a default chunk_size of 102,400. 
 
