@@ -25,8 +25,18 @@ results = model.number(seq)
 
 ```
 
-In this mode the model will print the path to the serialised msgpack file.
+The model will print the path to the serialised msgpack file.
 
 ```console
  Serialising output to anarcii-7a357575-3f3b-45d7-82c9-abe13ceb4c98-imgt.msgpack as the number of sequences exceeds the serialisation limit of 2.
+```
+
+The returned object is also the path.
+```python
+print(results)
+```
+
+Returns
+```console
+anarcii-7a357575-3f3b-45d7-82c9-abe13ceb4c98-imgt.msgpack
 ```
