@@ -124,3 +124,5 @@ Finally, if ANARCII has output your large number of numbered sequences into a .m
 ```python
 model.to_csv("my_csv.csv")
 ```
+
+This will also work if you have converted to an alternate numbering scheme.
