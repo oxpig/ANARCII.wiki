@@ -4,6 +4,8 @@
 pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple anarcii
 ```
 
+<br>
+
 ### Install from GitHub
 
 Simply clone the repo into a clean environment with pip.
@@ -18,7 +20,17 @@ cd ANARCII-DEV
 pip install .
 ```
 
-Test things work in the command line.
+<br>
+
+### Check in CLI
+
+Check version.
+```shell
+anarcii --version
+```
+ <br>
+
+Or test numbering.
 ```shell
 anarcii DVVMTQTPLSLPVSLGDQASISCRSSQSLVHSNGNTYLNWYLQKAGQSPKLLIYKVSNRFSGVPDRFSGSGSGTDFTLKISRVEAEDLGIYFCSQTTHVPPTFGGGTKLEIKR
 ```
