@@ -10,7 +10,6 @@ model = Anarcii(
     seq_type="antibody",
     mode="accuracy",
     max_seqs_len=2,
-    ncpu=1
 )
 
 ```
