@@ -1,3 +1,11 @@
+### Install with pip
+
+```bash
+pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple anarcii
+```
+
+### Install from GitHub
+
 Simply clone the repo into a clean environment with pip.
 
 ```shell
