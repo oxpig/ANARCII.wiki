@@ -3,7 +3,7 @@ MessagePack is an excellent way of working with big data (see https://msgpack.or
 ANARCII decides to write to a msgpack output based on the number of sequences being processed, and whether that number exceeds the **`max_seqs_len`** *(int, default=102400)* value. **`max_seqs_len`** is set on model instantiation.
 
 ```python
-# Lets simulate entering batch mode and creating a msgpack file by setting max_seqs_len to 2.
+# Lets enter batch mode and create a msgpack file by setting max_seqs_len to 2.
 model = Anarcii(
     seq_type="antibody",
     mode="accuracy",
