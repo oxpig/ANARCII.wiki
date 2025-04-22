@@ -61,6 +61,11 @@ Last output saved to my_file_path.msgpack in scheme: None.
 
 So you have written your ANARCII numbered sequences to a **`.msgpack`** file. How do you explore the contents?
 
+<br>
+
+#### Reading with a default chunk_size of 102,400. 
+
+
 ```python
 # import from_msgpack_map() from utils.
 from anarcii.utils import from_msgpack_map
