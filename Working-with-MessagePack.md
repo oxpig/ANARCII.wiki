@@ -45,7 +45,7 @@ Returns
 anarcii-7a357575-3f3b-45d7-82c9-abe13ceb4c98-imgt.msgpack
 ```
 
-However for any ANARCII output you can write to a MessagePack with the path of choice.
+Regardless of being in batch mode or not, any ANARCII output can be written to a MessagePack with the path of choice.
 
 ```python
 model.to_msgpack("my_file_path.msgpack")
