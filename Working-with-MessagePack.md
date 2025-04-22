@@ -28,7 +28,5 @@ results = model.number(seq)
 In this mode the model will print the path to the serialised msgpack file.
 
 ```console
-Using device CUDA with 1 CPUs
-
  Serialising output to anarcii-7a357575-3f3b-45d7-82c9-abe13ceb4c98-imgt.msgpack as the number of sequences exceeds the serialisation limit of 2.
 ```
