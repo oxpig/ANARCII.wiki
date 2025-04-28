@@ -32,4 +32,6 @@ All available flags are listed below:
 
 **`--output`**, **`-o`** - Specify the output file (must end in .csv or .msgpack).
 
-**`--verbose`**, **`-v`** - Run on CPU (default: False).
+**`--version`**, **`-V`** - Show version.
+
+**`--verbose`**, **`-v`** - Print details of runtime and batch processing.
