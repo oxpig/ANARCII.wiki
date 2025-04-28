@@ -33,7 +33,7 @@ Check version.
 anarcii --version
 ```
 
-Or test numbering (run on CPU - if you have a GPU and CUDA then remove --cpu).
+Or test numbering in CPU mode.
 ```shell
 anarcii --cpu DVVMTQTPLSLPVSLGDQASISCRSSQSLVHSNGNTYLNWYLQKAGQSPKLLIYKVSNRFSGVPDRFSGSGSGTDFTLKISRVEAEDLGIYFCSQTTHVPPTFGGGTKLEIKR
 ```
