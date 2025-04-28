@@ -4,6 +4,12 @@
 pip install anarcii
 ```
 
+### Install with conda
+
+```bash
+conda install conda-forge::anarcii
+```
+
 
 ### Install from GitHub
 
