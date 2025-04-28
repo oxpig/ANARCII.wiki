@@ -33,9 +33,9 @@ Check version.
 anarcii --version
 ```
 
-Or test numbering.
+Or test numbering (run on CPU - if you have a GPU and CUDA then remove --cpu).
 ```shell
-anarcii DVVMTQTPLSLPVSLGDQASISCRSSQSLVHSNGNTYLNWYLQKAGQSPKLLIYKVSNRFSGVPDRFSGSGSGTDFTLKISRVEAEDLGIYFCSQTTHVPPTFGGGTKLEIKR
+anarcii --cpu DVVMTQTPLSLPVSLGDQASISCRSSQSLVHSNGNTYLNWYLQKAGQSPKLLIYKVSNRFSGVPDRFSGSGSGTDFTLKISRVEAEDLGIYFCSQTTHVPPTFGGGTKLEIKR
 ```
 
 Confirm that torch has been installed corrrectly and a GPU is being used by inspecting the output which should look like this (depending on the number of available CPUs):
