@@ -16,12 +16,12 @@ conda install conda-forge::anarcii
 Simply clone the repo into a clean environment with pip.
 
 ```shell
-git clone git@github.com:ALGW71/ANARCII-DEV.git
+git clone git@github.com:oxpig/ANARCII.git
 ```
 
 Then run install from the home directory.
 ```shell
-cd ANARCII-DEV
+cd ANARCII
 pip install .
 ```
 
