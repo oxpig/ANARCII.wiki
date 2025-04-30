@@ -8,3 +8,8 @@ The following is then done on main.
 bump-my-version bump {major|minor|patch}
 git push --follow-tags
 ```
+
+### Pip
+
+
+### Conda
