@@ -25,7 +25,7 @@
 * [Sequence scores](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs#understanding-sequence-scores)
 * [Unknown mode](https://github.com/ALGW71/ANARCII-DEV/wiki/FAQs#unknown-mode)
 
-### [Version control](https://github.com/oxpig/ANARCII/wiki/Making-changes-and-updating-the-versions)
+### [Version control](https://github.com/oxpig/ANARCII/wiki/Making-changes-and-updating-the-versions-(devs))
 
 <br>
 
