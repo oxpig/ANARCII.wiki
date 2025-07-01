@@ -13,6 +13,13 @@ bump-my-version bump {major|minor|patch}
 git push --follow-tags
 ```
 
+An example patch would be:
+```bash
+bump-my-version bump patch
+git push --follow-tags
+```
+
+
 ### Pip
 
 
