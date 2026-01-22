@@ -1,0 +1,1 @@
+If using ANARCII for a screening tool, then we recommend raising the internal score cutoffs which as set to ensure rare sequence formats such as VNARs always numbered despite being highly dissimilar from conventional antibody sequences.
