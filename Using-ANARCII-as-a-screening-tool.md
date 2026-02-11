@@ -45,5 +45,12 @@ See the difference between antibody accuracy and speed models below:
 ### Speed
 <img width="4000" height="200" alt="antibody_speed_tcrs" src="https://github.com/user-attachments/assets/983da549-b0f7-4891-a74f-5db60e15cfd1" />
 
+## TCRs
+### Accuracy
+<img width="4000" height="200" alt="tcr_accuracy_tcrs" src="https://github.com/user-attachments/assets/9b8664a6-4b70-4fd8-a1df-4d13ea1269d0" />
+
+### Speed
+<img width="4000" height="200" alt="tcr_speed_tcrs" src="https://github.com/user-attachments/assets/52a1e4c5-437d-47b0-9ea1-2f1af3d155e0" />
+
 
 ```
