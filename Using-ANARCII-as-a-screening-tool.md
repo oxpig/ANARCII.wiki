@@ -37,7 +37,7 @@ From inspection of sequence score distributions we can observed that they are di
     }
 ```
 
-See the difference between accuracy and speed models below:
+See the difference between antibody accuracy and speed models below:
 
 ### Accuracy
 <img width="4000" height="200" alt="antibody_accuracy_tcrs" src="https://github.com/user-attachments/assets/fccd9851-3615-451a-8af2-b9ebefb75966" />
