@@ -40,10 +40,10 @@ From inspection of sequence score distributions we can observed that they are di
 See the difference between accuracy and speed models below:
 
 ### Accuracy
-<img width="4000" height="800" alt="antibody_accuracy_tcrs" src="https://github.com/user-attachments/assets/fccd9851-3615-451a-8af2-b9ebefb75966" />
+<img width="4000" height="200" alt="antibody_accuracy_tcrs" src="https://github.com/user-attachments/assets/fccd9851-3615-451a-8af2-b9ebefb75966" />
 
 ### Speed
-<img width="4000" height="800" alt="antibody_speed_tcrs" src="https://github.com/user-attachments/assets/983da549-b0f7-4891-a74f-5db60e15cfd1" />
+<img width="4000" height="200" alt="antibody_speed_tcrs" src="https://github.com/user-attachments/assets/983da549-b0f7-4891-a74f-5db60e15cfd1" />
 
 
 ```
