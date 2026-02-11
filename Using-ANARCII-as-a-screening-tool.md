@@ -24,7 +24,7 @@ VNAR_CUTOFF_SCORE = 24
 
 Manually altering this in the codebase and rerunning pip install on the local folder will change these.
 
-From inspection of sequence score distributions we can observed that they are different for each model, therefore we worked out those scores that fall roughly 3-5SD below the median (did not use mean as the data had a long tail) and used these as warnings.
+From inspection of sequence score distributions we can observed that they are different for each model, therefore we worked out those scores that fall roughly 3-5SD below the median (did not use mean as the data had a long tail), or esle where the datasets visibly diverged on the plots (see TCRs) and used these as warnings.
 
 ```python
     warning_thresholds = {
