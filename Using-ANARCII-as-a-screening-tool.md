@@ -23,3 +23,27 @@ VNAR_CUTOFF_SCORE = 24
 ```
 
 Manually altering this in the codebase and rerunning pip install on the local folder will change these.
+
+From inspection of sequence score distributions we can observed that they are different for each model, therefore we worked out those scores that fall roughly 3-5SD below the median (did not use mean as the data had a long tail) and used these as warnings.
+
+```python
+    warning_thresholds = {
+        "antibody_accuracy": 25,
+        "antibody_speed": 22.5,
+        "tcr_accuracy": 32.5,
+        "tcr_speed": 32.5,
+        "shark_accuracy": 24.5,
+        "shark_speed": 24.5,
+    }
+```
+
+See the difference between accuracy and speed models below:
+
+### Accuracy
+<img width="4000" height="800" alt="antibody_accuracy_tcrs" src="https://github.com/user-attachments/assets/fccd9851-3615-451a-8af2-b9ebefb75966" />
+
+### Speed
+<img width="4000" height="800" alt="antibody_speed_tcrs" src="https://github.com/user-attachments/assets/983da549-b0f7-4891-a74f-5db60e15cfd1" />
+
+
+```
