@@ -56,5 +56,11 @@ results = model.number(seqs)
 - **`max_seqs_len`** *(int, default=102400)*:  
   Defined the threshold for entering batch mode. If the input fasta file or list of sequences is greater than 102,400 then the model will enter batch mode to save RAM (writing outputs to a **`.msgpack`** file which can be accessed in a memory efficient way). Outputs must be accessed by running **`model.to_csv("myseqs.csv")`** etc or interacting with the **`.msgpack`** file. This can be increased if you are not limited by RAM and want the model to return an object in python. See [MessagePack](https://github.com/oxpig/ANARCII/wiki/Working-with-MessagePack).
 
+- **`return_logits`** *(bool, default=False)*:  
+  Returns the logit values associated with each position to allow users to inspect relative differences in model confidence. Please note that these are heavily context dependent, therefore it is challenging to compare the same values across different sequence types/content.
+
+- **`low_score_warn`** *(bool, default=False)*:
+Warns users when a sequence score falls outside the defined window from known sequence sets. See [Using ANARCII as a screening tool](https://github.com/oxpig/ANARCII/wiki/Using-ANARCII-as-a-screening-tool). Please note this feature is not available in batch mode.
+
 
 
